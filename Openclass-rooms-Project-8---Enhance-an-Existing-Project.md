@@ -1,4 +1,4 @@
-**# Overview**
+# Overview
 
 In this project, I was provided with an already existing app by OpenClassroom. The codebase belongs to the famous TodoMVC Project, the language they chose was Vanilla JS.
 The application's architecture is based on MVC i.e. Model, View and Controller.
